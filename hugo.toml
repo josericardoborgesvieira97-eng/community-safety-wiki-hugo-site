@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Community Safety Wiki"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "A community wiki with a photo checking tool for local marketplace groups."
